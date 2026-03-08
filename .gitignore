@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+
+# Local customizations
+*.local.mdc
+*.local.md
+.env
+.env.local
+
+# Internal drafts (not for public repo)
+*-launch-post.md
+*-draft.md

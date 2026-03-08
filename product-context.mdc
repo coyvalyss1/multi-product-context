@@ -1,0 +1,40 @@
+---
+description: Product architecture context for multi-product workspaces
+alwaysApply: true
+---
+
+# Product Architecture
+
+## Umbrella: Your Company
+One infrastructure project. Shared auth. Multiple products:
+
+### Product A (Consumer)
+- Domain: app.yourproduct.com
+- Web: your-app/client/
+- iOS: YourApp/ (SwiftUI)
+- Purpose: [What this product does]
+- Key features: [List key features]
+
+### Product B (B2B)
+- Domain: business.yourcompany.com
+- Web: your-app/business/
+- Purpose: [What this product does]
+- Key features: [List key features]
+
+### Product C (Consumer)
+- Domain: productc.com
+- Web: ProductC/web/ (separate repo)
+- Purpose: [What this product does]
+- Key features: [List key features]
+
+## Shared Infrastructure
+- Cloud Functions: your-app/functions/
+- Database: shared across all products
+- Auth: shared auth system
+- Storage: shared storage bucket
+
+## Routing Guide (When the user says...)
+- "Product A" / "the app" → your-app/client/ + YourApp/ (iOS)
+- "Product B" / "B2B" / "business" → your-app/business/
+- "Product C" → ProductC/web/
+- "Backend" / "functions" → your-app/functions/

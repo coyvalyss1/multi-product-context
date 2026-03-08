@@ -1,0 +1,52 @@
+---
+description: Keep TODO_Master.md updated throughout every session
+alwaysApply: true
+---
+
+# TODO Master Sync
+
+The active work tracker lives at `your-app/docs/TODO_Master.md`. Keep it updated so every agent session knows what's in flight.
+
+## When to update
+
+**On session start (if doing tracked work):**
+- Check `docs/TODO_Master.md` for the item
+- Mark it "In Progress" if not already
+- Note your agent ID (first 6 chars of transcript) for resumability
+
+**On completing a feature/fix:**
+- Move the item to "Recently Completed" with date and one-line summary
+- Don't delete items; they become session history
+
+**On creating a new plan:**
+- Add a corresponding entry to "Up Next" or "In Progress"
+- Include: Product abbreviation, Plan file ID, brief description
+
+**On discovering new work:**
+- Add it to "Up Next" with priority order
+- Brief description (one line)
+
+## Format
+
+```markdown
+## In Progress
+- [ ] **Feature Name** | Product: A | Plan: `plan_file_id` | Agent: [chat-id]
+  - Status: one-line progress note
+
+## Up Next (Prioritized)
+- [ ] **Feature Name** | Product: B | Brief description
+
+## Recently Completed
+- [x] **Feature Name** | Product: C | Completed: 2026-03-06 | Summary
+```
+
+## Rules
+
+- Max ~30 items visible (if it grows beyond that, prune completed items to your session log)
+- Each item is an epic/feature, not a sub-task
+- "Plan:" links to the `.plan.md` file when one exists
+- "Agent:" notes which chat session owns the work (for resumability)
+
+## Important
+
+This is **not** a micro-task tracker. It's a session-to-session visibility layer. Sub-tasks live in plan files. This tracker answers: "What's in flight right now? What's next? What did we just ship?"
