@@ -146,9 +146,9 @@ Use short codes in the tracker for readability:
 | C | Art App |
 | All | Shared Infrastructure |
 
-### Scaling Beyond 3 Products
+### Scaling to Many Products
 
-The system works the same way with 5, 10, or 20 products. The product context rule just gets longer. The tracker stays lean because each item is one line.
+The system works the same way whether you have a few products or dozens. The product context rule just gets longer. The tracker stays lean because each item is one line.
 
 ## Design Decisions
 
@@ -166,9 +166,7 @@ The system works the same way with 5, 10, or 20 products. The product context ru
 
 ## From the Creator
 
-Built by the creator of [Model Matchmaker](https://github.com/coyvalyss1/model-matchmaker) (100+ stars), an open-source tool that routes your AI prompts to the right model and mode.
-
-I'm building tools to make AI-augmented development faster and more intentional. Check out [DoMoreWorld](https://domoreworld.com) if you're interested in the bigger picture.
+Built by the creator of [Model Matchmaker](https://github.com/coyvalyss1/model-matchmaker), an open-source tool that routes your AI prompts to the right model and mode based on your prompt patterns.
 
 ## Contributing
 

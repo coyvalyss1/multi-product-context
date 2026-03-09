@@ -2,7 +2,7 @@
   "name": "multi-product-context",
   "description": "Two Cursor rules and a lean tracker that give every AI agent instant context about your multi-product workspace. No setup beyond copying files.",
   "version": "1.0.0",
-  "author": { "name": "Valyss LLC" },
+  "author": { "name": "Coy Byron" },
   "homepage": "https://github.com/coyvalyss1/multi-product-context",
   "repository": "https://github.com/coyvalyss1/multi-product-context",
   "license": "MIT",
