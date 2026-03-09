@@ -166,7 +166,7 @@ The system works the same way whether you have a few products or dozens. The pro
 
 ## From the Creator
 
-Built by the creator of [Model Matchmaker](https://github.com/coyvalyss1/model-matchmaker), an open-source tool that routes your AI prompts to the right model and mode based on your prompt patterns.
+Built by Coy Byron ([Valyss LLC](https://business.valyss.com)), creator of [Model Matchmaker](https://github.com/coyvalyss1/model-matchmaker), an open-source tool that routes your AI prompts to the right model and mode based on your prompt patterns.
 
 ## Contributing
 
